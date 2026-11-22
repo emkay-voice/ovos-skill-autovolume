@@ -1,0 +1,23 @@
+{
+  "skill_id": "ovos-skill-autovolume.emkay-voice",
+  "source": "https://github.com/emkay-voice/ovos-skill-autovolume",
+  "package_name": "ovos-skill-autovolume",
+  "pip_spec": "ovos-skill-autovolume",
+  "license": "Apache-2.0",
+  "author": "emkay-voice",
+  "name": "Automatisk lydstyrke",
+  "description": "Taler højere, når der er larm i rummet, og stille, når der er roligt, og lærer den lydstyrke, du kan lide, af de gange du selv skruer. Slå den til og fra, spørg hvordan den står, eller få den til at glemme, hvad den har lært. Kun lydniveauet måles, på enheden.",
+  "examples": [
+    "slå automatisk lydstyrke til",
+    "slå automatisk lydstyrke fra",
+    "er automatisk lydstyrke slået til",
+    "glem hvad du har lært om lydstyrken"
+  ],
+  "tags": [
+    "lydstyrke",
+    "automatisk lydstyrke",
+    "støj",
+    "privatliv"
+  ],
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-autovolume/main/icon.png"
+}

@@ -1,0 +1,23 @@
+{
+  "skill_id": "ovos-skill-autovolume.emkay-voice",
+  "source": "https://github.com/emkay-voice/ovos-skill-autovolume",
+  "package_name": "ovos-skill-autovolume",
+  "pip_spec": "ovos-skill-autovolume",
+  "license": "Apache-2.0",
+  "author": "emkay-voice",
+  "name": "Bolumen automatikoa",
+  "description": "Ozenago hitz egiten du gelan zarata dagoenean eta baxuago lasai dagoenean, eta zuk zeuk bolumena doitzen duzun aldietatik ikasten du zer gustatzen zaizun. Piztu edo itzali, galdetu nola dagoen edo ahaztarazi ikasitakoa. Soinu-maila bakarrik neurtzen da, gailuan.",
+  "examples": [
+    "piztu bolumen automatikoa",
+    "itzali bolumen automatikoa",
+    "piztuta al dago bolumen automatikoa",
+    "ahaztu bolumenari buruz ikasi duzuna"
+  ],
+  "tags": [
+    "bolumena",
+    "bolumen automatikoa",
+    "zarata",
+    "pribatutasuna"
+  ],
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-autovolume/main/icon.png"
+}

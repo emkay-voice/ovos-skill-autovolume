@@ -1,0 +1,23 @@
+{
+  "skill_id": "ovos-skill-autovolume.emkay-voice",
+  "source": "https://github.com/emkay-voice/ovos-skill-autovolume",
+  "package_name": "ovos-skill-autovolume",
+  "pip_spec": "ovos-skill-autovolume",
+  "license": "Apache-2.0",
+  "author": "emkay-voice",
+  "name": "Auto volume",
+  "description": "Speaks up when the room is noisy and softly when it's quiet, and learns the volume you like from the times you set it yourself. Turn it on or off, ask how it stands, or make it forget what it has learned. Only loudness is measured, on the device.",
+  "examples": [
+    "turn on auto volume",
+    "turn off auto volume",
+    "is auto volume on",
+    "forget what you learned about the volume"
+  ],
+  "tags": [
+    "volume",
+    "auto volume",
+    "noise",
+    "privacy"
+  ],
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-autovolume/main/icon.png"
+}

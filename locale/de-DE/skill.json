@@ -1,0 +1,23 @@
+{
+  "skill_id": "ovos-skill-autovolume.emkay-voice",
+  "source": "https://github.com/emkay-voice/ovos-skill-autovolume",
+  "package_name": "ovos-skill-autovolume",
+  "pip_spec": "ovos-skill-autovolume",
+  "license": "Apache-2.0",
+  "author": "emkay-voice",
+  "name": "Automatische Lautstärke",
+  "description": "Spricht lauter, wenn es im Raum laut ist, und leiser, wenn es ruhig ist, und lernt die Lautstärke, die du magst, aus den Malen, in denen du sie selbst einstellst. Ein- und ausschalten, nach dem Stand fragen oder das Gelernte vergessen lassen. Gemessen wird nur die Lautheit, auf dem Gerät.",
+  "examples": [
+    "schalte die automatische Lautstärke ein",
+    "schalte die automatische Lautstärke aus",
+    "ist die automatische Lautstärke an",
+    "vergiss was du über die Lautstärke gelernt hast"
+  ],
+  "tags": [
+    "lautstärke",
+    "automatische lautstärke",
+    "lärm",
+    "privatsphäre"
+  ],
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-autovolume/main/icon.png"
+}

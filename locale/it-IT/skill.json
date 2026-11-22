@@ -1,0 +1,23 @@
+{
+  "skill_id": "ovos-skill-autovolume.emkay-voice",
+  "source": "https://github.com/emkay-voice/ovos-skill-autovolume",
+  "package_name": "ovos-skill-autovolume",
+  "pip_spec": "ovos-skill-autovolume",
+  "license": "Apache-2.0",
+  "author": "emkay-voice",
+  "name": "Volume automatico",
+  "description": "Parla più forte quando nella stanza c'è rumore e più piano quando c'è calma, e impara il volume che ti piace dalle volte in cui lo regoli tu. Attivalo o disattivalo, chiedi a che punto è o fagli dimenticare quello che ha imparato. Si misura solo il livello del suono, sul dispositivo.",
+  "examples": [
+    "attiva il volume automatico",
+    "disattiva il volume automatico",
+    "il volume automatico è attivo",
+    "dimentica quello che hai imparato sul volume"
+  ],
+  "tags": [
+    "volume",
+    "volume automatico",
+    "rumore",
+    "privacy"
+  ],
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-autovolume/main/icon.png"
+}

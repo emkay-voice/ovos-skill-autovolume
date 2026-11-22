@@ -1,0 +1,23 @@
+{
+  "skill_id": "ovos-skill-autovolume.emkay-voice",
+  "source": "https://github.com/emkay-voice/ovos-skill-autovolume",
+  "package_name": "ovos-skill-autovolume",
+  "pip_spec": "ovos-skill-autovolume",
+  "license": "Apache-2.0",
+  "author": "emkay-voice",
+  "name": "Automatisch volume",
+  "description": "Praat harder als het lawaaierig is in de kamer en zachter als het rustig is, en leert het volume dat je fijn vindt van de keren dat je het zelf instelt. Zet het aan of uit, vraag hoe het ervoor staat of laat het vergeten wat het heeft geleerd. Alleen het geluidsniveau wordt gemeten, op het apparaat.",
+  "examples": [
+    "zet automatisch volume aan",
+    "zet automatisch volume uit",
+    "staat automatisch volume aan",
+    "vergeet wat je over het volume hebt geleerd"
+  ],
+  "tags": [
+    "volume",
+    "automatisch volume",
+    "lawaai",
+    "privacy"
+  ],
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-autovolume/main/icon.png"
+}

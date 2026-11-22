@@ -1,0 +1,23 @@
+{
+  "skill_id": "ovos-skill-autovolume.emkay-voice",
+  "source": "https://github.com/emkay-voice/ovos-skill-autovolume",
+  "package_name": "ovos-skill-autovolume",
+  "pip_spec": "ovos-skill-autovolume",
+  "license": "Apache-2.0",
+  "author": "emkay-voice",
+  "name": "Volume automático",
+  "description": "Fala mais alto quando tem barulho no ambiente e mais baixo quando está tranquilo, e aprende o volume de que você gosta a partir das vezes em que você mesmo o ajusta. Ligue ou desligue, pergunte como está ou faça ele esquecer o que aprendeu. Só o nível do som é medido, no dispositivo.",
+  "examples": [
+    "ligue o volume automático",
+    "desligue o volume automático",
+    "o volume automático está ligado",
+    "esqueça o que você aprendeu sobre o volume"
+  ],
+  "tags": [
+    "volume",
+    "volume automático",
+    "barulho",
+    "privacidade"
+  ],
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-autovolume/main/icon.png"
+}

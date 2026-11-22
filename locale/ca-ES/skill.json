@@ -1,0 +1,23 @@
+{
+  "skill_id": "ovos-skill-autovolume.emkay-voice",
+  "source": "https://github.com/emkay-voice/ovos-skill-autovolume",
+  "package_name": "ovos-skill-autovolume",
+  "pip_spec": "ovos-skill-autovolume",
+  "license": "Apache-2.0",
+  "author": "emkay-voice",
+  "name": "Volum automàtic",
+  "description": "Parla més fort quan hi ha soroll a l'habitació i més fluix quan hi ha calma, i aprèn el volum que t'agrada de les vegades que l'ajustes tu. Activa'l o desactiva'l, pregunta com està o fes que oblidi el que ha après. Només es mesura el nivell de so, al dispositiu.",
+  "examples": [
+    "activa el volum automàtic",
+    "desactiva el volum automàtic",
+    "està activat el volum automàtic",
+    "oblida el que has après sobre el volum"
+  ],
+  "tags": [
+    "volum",
+    "volum automàtic",
+    "soroll",
+    "privadesa"
+  ],
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-autovolume/main/icon.png"
+}

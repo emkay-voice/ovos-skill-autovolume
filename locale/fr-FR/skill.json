@@ -1,0 +1,23 @@
+{
+  "skill_id": "ovos-skill-autovolume.emkay-voice",
+  "source": "https://github.com/emkay-voice/ovos-skill-autovolume",
+  "package_name": "ovos-skill-autovolume",
+  "pip_spec": "ovos-skill-autovolume",
+  "license": "Apache-2.0",
+  "author": "emkay-voice",
+  "name": "Volume automatique",
+  "description": "Parle plus fort quand la pièce est bruyante et plus doucement quand c'est calme, et apprend le volume que tu aimes à partir des fois où tu le règles toi-même. Active-le ou désactive-le, demande où il en est, ou fais-lui oublier ce qu'il a appris. Seul le niveau sonore est mesuré, sur l'appareil.",
+  "examples": [
+    "active le volume automatique",
+    "désactive le volume automatique",
+    "est-ce que le volume automatique est activé",
+    "oublie ce que tu as appris sur le volume"
+  ],
+  "tags": [
+    "volume",
+    "volume automatique",
+    "bruit",
+    "vie privée"
+  ],
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-autovolume/main/icon.png"
+}

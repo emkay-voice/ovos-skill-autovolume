@@ -70,4 +70,4 @@ Apache-2.0, split the OVOS way: the plugin listens, the skill talks.
 
 ## License
 
-Apache-2.0
+Apache-2.0. Made by [emkay-voice](https://github.com/emkay-voice), maintained by Andreas Lorensen.

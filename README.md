@@ -1,4 +1,4 @@
-# <img src='icon.png' card_color='#2f78c4' width='50' height='50' style='vertical-align:bottom'/> Auto volume
+# <img src='icon.png' card_color='#0097A7' width='50' height='50' style='vertical-align:bottom'/> Auto volume
 
 Your OVOS speaks up when the room is noisy and softly when it's quiet, and
 learns the volume you like from the times you set it yourself. This skill is

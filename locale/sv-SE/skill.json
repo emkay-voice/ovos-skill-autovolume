@@ -1,0 +1,23 @@
+{
+  "skill_id": "ovos-skill-autovolume.emkay-voice",
+  "source": "https://github.com/emkay-voice/ovos-skill-autovolume",
+  "package_name": "ovos-skill-autovolume",
+  "pip_spec": "ovos-skill-autovolume",
+  "license": "Apache-2.0",
+  "author": "emkay-voice",
+  "name": "Automatisk volym",
+  "description": "Pratar högre när det är stökigt i rummet och tystare när det är lugnt, och lär sig vilken volym du gillar från de gånger du ställer in den själv. Slå på eller av, fråga hur den står, eller få den att glömma vad den har lärt sig. Bara ljudnivån mäts, på enheten.",
+  "examples": [
+    "slå på automatisk volym",
+    "stäng av automatisk volym",
+    "är automatisk volym på",
+    "glöm vad du har lärt dig om volymen"
+  ],
+  "tags": [
+    "volym",
+    "automatisk volym",
+    "buller",
+    "integritet"
+  ],
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-autovolume/main/icon.png"
+}

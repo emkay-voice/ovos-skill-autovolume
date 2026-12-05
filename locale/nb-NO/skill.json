@@ -1,0 +1,23 @@
+{
+  "skill_id": "ovos-skill-autovolume.emkay-voice",
+  "source": "https://github.com/emkay-voice/ovos-skill-autovolume",
+  "package_name": "ovos-skill-autovolume",
+  "pip_spec": "ovos-skill-autovolume",
+  "license": "Apache-2.0",
+  "author": "emkay-voice",
+  "name": "Automatisk volum",
+  "description": "Snakker høyere når det er bråk i rommet og lavere når det er rolig, og lærer hvilket volum du liker av de gangene du skrur selv. Slå den på og av, spør hvordan den står, eller få den til å glemme hva den har lært. Bare lydnivået måles, på enheten.",
+  "examples": [
+    "slå på automatisk volum",
+    "slå av automatisk volum",
+    "er automatisk volum på",
+    "glem hva du har lært om volumet"
+  ],
+  "tags": [
+    "volum",
+    "automatisk volum",
+    "støy",
+    "personvern"
+  ],
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-autovolume/main/icon.png"
+}

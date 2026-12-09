@@ -1,0 +1,12 @@
+{"utterance": "turn off auto volume", "lang": "en-US", "skill_id": "ovos-skill-autovolume.emkay-voice", "intent_label": "disable.intent", "machine_generated": true}
+{"utterance": "switch off automatic volume", "lang": "en-US", "skill_id": "ovos-skill-autovolume.emkay-voice", "intent_label": "disable.intent", "machine_generated": true}
+{"utterance": "turn auto volume off", "lang": "en-US", "skill_id": "ovos-skill-autovolume.emkay-voice", "intent_label": "disable.intent", "machine_generated": true}
+{"utterance": "turn on auto volume", "lang": "en-US", "skill_id": "ovos-skill-autovolume.emkay-voice", "intent_label": "enable.intent", "machine_generated": true}
+{"utterance": "switch on automatic volume", "lang": "en-US", "skill_id": "ovos-skill-autovolume.emkay-voice", "intent_label": "enable.intent", "machine_generated": true}
+{"utterance": "turn auto volume on", "lang": "en-US", "skill_id": "ovos-skill-autovolume.emkay-voice", "intent_label": "enable.intent", "machine_generated": true}
+{"utterance": "forget what you learned about the volume", "lang": "en-US", "skill_id": "ovos-skill-autovolume.emkay-voice", "intent_label": "forget.intent", "machine_generated": true}
+{"utterance": "reset what you have learned about the volume", "lang": "en-US", "skill_id": "ovos-skill-autovolume.emkay-voice", "intent_label": "forget.intent", "machine_generated": true}
+{"utterance": "reset auto volume", "lang": "en-US", "skill_id": "ovos-skill-autovolume.emkay-voice", "intent_label": "forget.intent", "machine_generated": true}
+{"utterance": "is auto volume on", "lang": "en-US", "skill_id": "ovos-skill-autovolume.emkay-voice", "intent_label": "status.intent", "machine_generated": true}
+{"utterance": "is automatic volume off", "lang": "en-US", "skill_id": "ovos-skill-autovolume.emkay-voice", "intent_label": "status.intent", "machine_generated": true}
+{"utterance": "how is auto volume set", "lang": "en-US", "skill_id": "ovos-skill-autovolume.emkay-voice", "intent_label": "status.intent", "machine_generated": true}

@@ -1,0 +1,12 @@
+{"utterance": "stäng av auto volym", "lang": "sv-SE", "skill_id": "ovos-skill-autovolume.emkay-voice", "intent_label": "disable.intent", "machine_generated": true}
+{"utterance": "slå av autovolym", "lang": "sv-SE", "skill_id": "ovos-skill-autovolume.emkay-voice", "intent_label": "disable.intent", "machine_generated": true}
+{"utterance": "stäng av automatisk volym", "lang": "sv-SE", "skill_id": "ovos-skill-autovolume.emkay-voice", "intent_label": "disable.intent", "machine_generated": true}
+{"utterance": "slå på auto volym", "lang": "sv-SE", "skill_id": "ovos-skill-autovolume.emkay-voice", "intent_label": "enable.intent", "machine_generated": true}
+{"utterance": "sätt på autovolym", "lang": "sv-SE", "skill_id": "ovos-skill-autovolume.emkay-voice", "intent_label": "enable.intent", "machine_generated": true}
+{"utterance": "slå på automatisk volym", "lang": "sv-SE", "skill_id": "ovos-skill-autovolume.emkay-voice", "intent_label": "enable.intent", "machine_generated": true}
+{"utterance": "glöm vad du har lärt dig om volymen", "lang": "sv-SE", "skill_id": "ovos-skill-autovolume.emkay-voice", "intent_label": "forget.intent", "machine_generated": true}
+{"utterance": "nollställ auto volym", "lang": "sv-SE", "skill_id": "ovos-skill-autovolume.emkay-voice", "intent_label": "forget.intent", "machine_generated": true}
+{"utterance": "nollställ autovolym", "lang": "sv-SE", "skill_id": "ovos-skill-autovolume.emkay-voice", "intent_label": "forget.intent", "machine_generated": true}
+{"utterance": "är auto volym på", "lang": "sv-SE", "skill_id": "ovos-skill-autovolume.emkay-voice", "intent_label": "status.intent", "machine_generated": true}
+{"utterance": "är autovolym av", "lang": "sv-SE", "skill_id": "ovos-skill-autovolume.emkay-voice", "intent_label": "status.intent", "machine_generated": true}
+{"utterance": "är automatisk volym på", "lang": "sv-SE", "skill_id": "ovos-skill-autovolume.emkay-voice", "intent_label": "status.intent", "machine_generated": true}

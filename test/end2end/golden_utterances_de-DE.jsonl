@@ -1,0 +1,12 @@
+{"utterance": "schalte die automatische lautstärke aus", "lang": "de-DE", "skill_id": "ovos-skill-autovolume.emkay-voice", "intent_label": "disable.intent", "machine_generated": true}
+{"utterance": "mach die auto lautstärke aus", "lang": "de-DE", "skill_id": "ovos-skill-autovolume.emkay-voice", "intent_label": "disable.intent", "machine_generated": true}
+{"utterance": "deaktiviere die automatische lautstärke", "lang": "de-DE", "skill_id": "ovos-skill-autovolume.emkay-voice", "intent_label": "disable.intent", "machine_generated": true}
+{"utterance": "schalte die automatische lautstärke ein", "lang": "de-DE", "skill_id": "ovos-skill-autovolume.emkay-voice", "intent_label": "enable.intent", "machine_generated": true}
+{"utterance": "mach die auto lautstärke an", "lang": "de-DE", "skill_id": "ovos-skill-autovolume.emkay-voice", "intent_label": "enable.intent", "machine_generated": true}
+{"utterance": "aktiviere die automatische lautstärke", "lang": "de-DE", "skill_id": "ovos-skill-autovolume.emkay-voice", "intent_label": "enable.intent", "machine_generated": true}
+{"utterance": "vergiss was du über die lautstärke gelernt hast", "lang": "de-DE", "skill_id": "ovos-skill-autovolume.emkay-voice", "intent_label": "forget.intent", "machine_generated": true}
+{"utterance": "setze die automatische lautstärke zurück", "lang": "de-DE", "skill_id": "ovos-skill-autovolume.emkay-voice", "intent_label": "forget.intent", "machine_generated": true}
+{"utterance": "setze die auto lautstärke zurück", "lang": "de-DE", "skill_id": "ovos-skill-autovolume.emkay-voice", "intent_label": "forget.intent", "machine_generated": true}
+{"utterance": "ist die automatische lautstärke an", "lang": "de-DE", "skill_id": "ovos-skill-autovolume.emkay-voice", "intent_label": "status.intent", "machine_generated": true}
+{"utterance": "ist die auto lautstärke aus", "lang": "de-DE", "skill_id": "ovos-skill-autovolume.emkay-voice", "intent_label": "status.intent", "machine_generated": true}
+{"utterance": "ist die automatische lautstärke eingeschaltet", "lang": "de-DE", "skill_id": "ovos-skill-autovolume.emkay-voice", "intent_label": "status.intent", "machine_generated": true}

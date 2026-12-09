@@ -1,0 +1,12 @@
+{"utterance": "desactiva el volum automàtic", "lang": "ca-ES", "skill_id": "ovos-skill-autovolume.emkay-voice", "intent_label": "disable.intent", "machine_generated": true}
+{"utterance": "apaga el volum automatic", "lang": "ca-ES", "skill_id": "ovos-skill-autovolume.emkay-voice", "intent_label": "disable.intent", "machine_generated": true}
+{"utterance": "treu el volum automàtic", "lang": "ca-ES", "skill_id": "ovos-skill-autovolume.emkay-voice", "intent_label": "disable.intent", "machine_generated": true}
+{"utterance": "activa el volum automàtic", "lang": "ca-ES", "skill_id": "ovos-skill-autovolume.emkay-voice", "intent_label": "enable.intent", "machine_generated": true}
+{"utterance": "engega el volum automatic", "lang": "ca-ES", "skill_id": "ovos-skill-autovolume.emkay-voice", "intent_label": "enable.intent", "machine_generated": true}
+{"utterance": "posa el volum automàtic", "lang": "ca-ES", "skill_id": "ovos-skill-autovolume.emkay-voice", "intent_label": "enable.intent", "machine_generated": true}
+{"utterance": "oblida el que has après sobre el volum", "lang": "ca-ES", "skill_id": "ovos-skill-autovolume.emkay-voice", "intent_label": "forget.intent", "machine_generated": true}
+{"utterance": "reinicia el volum automàtic", "lang": "ca-ES", "skill_id": "ovos-skill-autovolume.emkay-voice", "intent_label": "forget.intent", "machine_generated": true}
+{"utterance": "restableix el volum automatic", "lang": "ca-ES", "skill_id": "ovos-skill-autovolume.emkay-voice", "intent_label": "forget.intent", "machine_generated": true}
+{"utterance": "està activat el volum automàtic", "lang": "ca-ES", "skill_id": "ovos-skill-autovolume.emkay-voice", "intent_label": "status.intent", "machine_generated": true}
+{"utterance": "esta desactivat el volum automatic", "lang": "ca-ES", "skill_id": "ovos-skill-autovolume.emkay-voice", "intent_label": "status.intent", "machine_generated": true}
+{"utterance": "està engegat el volum automàtic", "lang": "ca-ES", "skill_id": "ovos-skill-autovolume.emkay-voice", "intent_label": "status.intent", "machine_generated": true}

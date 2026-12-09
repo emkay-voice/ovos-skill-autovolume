@@ -1,0 +1,12 @@
+{"utterance": "slå auto lydstyrke fra", "lang": "da-DK", "skill_id": "ovos-skill-autovolume.emkay-voice", "intent_label": "disable.intent", "machine_generated": true}
+{"utterance": "slå autolydstyrke fra", "lang": "da-DK", "skill_id": "ovos-skill-autovolume.emkay-voice", "intent_label": "disable.intent", "machine_generated": true}
+{"utterance": "slå automatisk lydstyrke fra", "lang": "da-DK", "skill_id": "ovos-skill-autovolume.emkay-voice", "intent_label": "disable.intent", "machine_generated": true}
+{"utterance": "slå auto lydstyrke til", "lang": "da-DK", "skill_id": "ovos-skill-autovolume.emkay-voice", "intent_label": "enable.intent", "machine_generated": true}
+{"utterance": "slå autolydstyrke til", "lang": "da-DK", "skill_id": "ovos-skill-autovolume.emkay-voice", "intent_label": "enable.intent", "machine_generated": true}
+{"utterance": "slå automatisk lydstyrke til", "lang": "da-DK", "skill_id": "ovos-skill-autovolume.emkay-voice", "intent_label": "enable.intent", "machine_generated": true}
+{"utterance": "glem hvad du har lært om lydstyrken", "lang": "da-DK", "skill_id": "ovos-skill-autovolume.emkay-voice", "intent_label": "forget.intent", "machine_generated": true}
+{"utterance": "nulstil auto lydstyrke", "lang": "da-DK", "skill_id": "ovos-skill-autovolume.emkay-voice", "intent_label": "forget.intent", "machine_generated": true}
+{"utterance": "nulstil autolydstyrke", "lang": "da-DK", "skill_id": "ovos-skill-autovolume.emkay-voice", "intent_label": "forget.intent", "machine_generated": true}
+{"utterance": "er auto lydstyrke slået til", "lang": "da-DK", "skill_id": "ovos-skill-autovolume.emkay-voice", "intent_label": "status.intent", "machine_generated": true}
+{"utterance": "er autolydstyrke slået fra", "lang": "da-DK", "skill_id": "ovos-skill-autovolume.emkay-voice", "intent_label": "status.intent", "machine_generated": true}
+{"utterance": "er automatisk lydstyrke slået til", "lang": "da-DK", "skill_id": "ovos-skill-autovolume.emkay-voice", "intent_label": "status.intent", "machine_generated": true}

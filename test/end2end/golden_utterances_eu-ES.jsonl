@@ -1,0 +1,12 @@
+{"utterance": "desaktibatu bolumen automatikoa", "lang": "eu-ES", "skill_id": "ovos-skill-autovolume.emkay-voice", "intent_label": "disable.intent", "machine_generated": true}
+{"utterance": "itzali bolumen automatikoa", "lang": "eu-ES", "skill_id": "ovos-skill-autovolume.emkay-voice", "intent_label": "disable.intent", "machine_generated": true}
+{"utterance": "gelditu bolumen automatikoa", "lang": "eu-ES", "skill_id": "ovos-skill-autovolume.emkay-voice", "intent_label": "disable.intent", "machine_generated": true}
+{"utterance": "aktibatu bolumen automatikoa", "lang": "eu-ES", "skill_id": "ovos-skill-autovolume.emkay-voice", "intent_label": "enable.intent", "machine_generated": true}
+{"utterance": "piztu bolumen automatikoa", "lang": "eu-ES", "skill_id": "ovos-skill-autovolume.emkay-voice", "intent_label": "enable.intent", "machine_generated": true}
+{"utterance": "jarri bolumen automatikoa martxan", "lang": "eu-ES", "skill_id": "ovos-skill-autovolume.emkay-voice", "intent_label": "enable.intent", "machine_generated": true}
+{"utterance": "ahaztu bolumenari buruz ikasi duzuna", "lang": "eu-ES", "skill_id": "ovos-skill-autovolume.emkay-voice", "intent_label": "forget.intent", "machine_generated": true}
+{"utterance": "berrezarri bolumen automatikoa", "lang": "eu-ES", "skill_id": "ovos-skill-autovolume.emkay-voice", "intent_label": "forget.intent", "machine_generated": true}
+{"utterance": "hasi berriro bolumen automatikoarekin", "lang": "eu-ES", "skill_id": "ovos-skill-autovolume.emkay-voice", "intent_label": "forget.intent", "machine_generated": true}
+{"utterance": "piztuta al dago bolumen automatikoa", "lang": "eu-ES", "skill_id": "ovos-skill-autovolume.emkay-voice", "intent_label": "status.intent", "machine_generated": true}
+{"utterance": "itzalita al dago bolumen automatikoa", "lang": "eu-ES", "skill_id": "ovos-skill-autovolume.emkay-voice", "intent_label": "status.intent", "machine_generated": true}
+{"utterance": "bolumen automatikoa piztuta al dago", "lang": "eu-ES", "skill_id": "ovos-skill-autovolume.emkay-voice", "intent_label": "status.intent", "machine_generated": true}

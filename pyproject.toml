@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "ovos-skill-autovolume"
-version = "0.1.1"
+version = "0.1.2"
 description = "OVOS skill: turn auto volume on and off by voice, ask how it stands, or make it forget what it has learned - the voice for ovos-audio-transformer-plugin-autovolume"
 readme = "README.md"
 license = {text = "Apache-2.0"}

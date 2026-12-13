@@ -68,6 +68,10 @@ In the Mycroft days this was my
 ear for an icon and "set auto volume on" to start it. This is new code under
 Apache-2.0, split the OVOS way: the plugin listens, the skill talks.
 
+## Questions and ideas
+
+Ask, share an idea or show what you made in [Store & Skills](https://github.com/orgs/emkay-voice/discussions/categories/store-skills) in Emkay's discussions – reading needs no account. Something that doesn't work goes in this repo's [issues](https://github.com/emkay-voice/ovos-skill-autovolume/issues).
+
 ## License
 
 Apache-2.0. Made by [emkay-voice](https://github.com/emkay-voice), maintained by Andreas Lorensen.

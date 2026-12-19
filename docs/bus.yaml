@@ -1,0 +1,9 @@
+# The bus messages this repo sends and hears – read by the Emkay technical manual
+# (emkay.ai/technical-manual), format: github.com/emkay-voice/design/blob/main/guide/bus.md
+
+emits:
+  ovos.autovolume.{command}:
+    when: send ovos.autovolume.<command> and return the plugin's answer, or None
+listens:
+  ovos.autovolume.{command}.response:
+    does: the answer to ovos.autovolume.{command}, which it asked

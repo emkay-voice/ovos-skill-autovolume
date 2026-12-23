@@ -9,7 +9,10 @@ from padacioso.bracket_expansion import expand_parentheses
 import ovos_skill_autovolume
 
 ROOT = Path(ovos_skill_autovolume.__file__).resolve().parent / "locale"
-LANGS = sorted(p.name for p in ROOT.iterdir())
+#: Emkay's languages (emkay-voice/design's languages.json) have every text. Other
+#: languages come one file at a time from OVOS Localize, so they may be partial.
+LANGS = ["ca-ES", "da-DK", "de-DE", "en-US", "es-ES", "eu-ES", "fr-FR", "gl-ES", "it-IT", "nb-NO", "nl-NL",
+         "pt-BR", "pt-PT", "sv-SE"]
 INTENTS = ["enable", "disable", "forget", "status"]
 DIALOGS = ["enabled", "disabled", "forgotten", "status_on", "status_on_learned",
            "status_on_learned_one", "status_off", "not_installed"]
@@ -33,11 +36,6 @@ def container(lang):
     for name in INTENTS:
         c.add_intent(name, lines(lang, name, "intent"))
     return c
-
-
-def test_all_emkay_languages():
-    assert LANGS == ["ca-ES", "da-DK", "de-DE", "en-US", "es-ES", "eu-ES", "fr-FR", "gl-ES",
-                     "it-IT", "nb-NO", "nl-NL", "pt-BR", "pt-PT", "sv-SE"]
 
 
 @pytest.mark.parametrize("lang", LANGS)
